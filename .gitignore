@@ -1,0 +1,34 @@
+# 克隆的外部仓库
+everything-claude-code/
+
+# 环境变量 & 密钥
+.env
+.env.*
+!.env.example
+
+# 依赖目录
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 构建产物
+dist/
+build/
+*.egg-info/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code 会话文件（本地生成，不纳入版本控制）
+.claude/settings.local.json
+.claude/tmp/
+
+# Git worktree（重型任务隔离工作区，本地生成）
+.worktrees/
